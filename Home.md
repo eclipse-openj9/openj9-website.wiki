@@ -1,6 +1,9 @@
-Welcome to the openj9-website wiki!
+The Eclipse OpenJ9 website is built using [React.js](https://reactjs.org/) and [Gatsby.js](https://www.gatsbyjs.org/).
 
-The content for the OpenJ9 website is maintained by contributors to the Eclipse OpenJ9 project. 
+To contribute to the website, read the [contribution guidelines](https://github.com/eclipse/openj9-website/blob/master/CONTRIBUTING.md), which include the following activities:
 
-The website is hosted on an Eclipse web server, following processes that are described in the [Eclipse project handbook](https://www.eclipse.org/projects/handbook/). Any processes that are unique to the OpenJ9 area of the site are recorded in this wiki.
+- signing the Eclipse Contributor agreement
+- creating a local development environment
+- updating the news page
+- redirecting pages
 
